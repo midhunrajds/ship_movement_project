@@ -68,6 +68,11 @@ This project shows that ship motion prediction is strongly influenced by sea-sta
 This project uses the Ship Movements Dataset from the GitHub repository
 [aalvarell/ship-movement-dataset](https://github.com/aalvarell/ship-movement-dataset).
 
-The dataset contains movements of 45 ships recorded at the Outer Port of Punta Langosteira
-(A Coruña, Spain) from 2015 to 2020. It includes weather, sea-state, ship-characteristic,
-berthing-zone, and ship-movement variables for supervised learning tasks.
+The dataset contains the movements of 45 ships recorded at the Outer Port of Punta Langosteira
+(A Coruña, Spain) from 2015 to 2020. It is intended for training supervised machine learning models that predict future movements of a moored ship.
+
+The repository documents the data sources, variable definitions, and the train/test split used for the movement prediction task.
+
+## License
+
+The original dataset is licensed under **CC BY 4.0** as stated in the source repository.
