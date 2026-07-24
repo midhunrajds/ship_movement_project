@@ -29,12 +29,11 @@ ship_movement_project/
 
 ## Featured Reports
 
-Open the full HTML report hub here:
+[![Project Report Index](images/summary.png)](https://midhunrajds.github.io/ship_movement_project/)
 
-- [Project Report Index](https://midhunrajds.github.io/ship_movement_project/)
-- [Heave Motion Report](https://midhunrajds.github.io/ship_movement_project/01_heave_motion_prediction.html)
-- [Roll Motion Report](https://midhunrajds.github.io/ship_movement_project/02_roll_motion_prediction.html)
-- [Project Summary Report](https://midhunrajds.github.io/ship_movement_project/03_project_summary.html)
+[![Heave Motion Report](images/heave.png)](https://midhunrajds.github.io/ship_movement_project/01_heave_motion_prediction.html)
+
+[![Roll Motion Report](images/roll.png)](https://midhunrajds.github.io/ship_movement_project/02_roll_motion_prediction.html)
 
 ## Notebooks
 
