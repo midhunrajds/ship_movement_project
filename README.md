@@ -62,3 +62,12 @@ Open the full HTML report hub here:
 ## Conclusion
 
 This project shows that ship motion prediction is strongly influenced by sea-state and berth-related variables, but generalization to unseen vessels is difficult. The results suggest that more advanced models or additional physical features would be needed for deployment-grade prediction.
+
+## Dataset Source
+
+This project uses the Ship Movements Dataset from the GitHub repository
+[aalvarell/ship-movement-dataset](https://github.com/aalvarell/ship-movement-dataset).
+
+The dataset contains movements of 45 ships recorded at the Outer Port of Punta Langosteira
+(A Coruña, Spain) from 2015 to 2020. It includes weather, sea-state, ship-characteristic,
+berthing-zone, and ship-movement variables for supervised learning tasks.
